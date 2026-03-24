@@ -1,1 +1,1 @@
-# LPRS2
+# LPRS2 Labs

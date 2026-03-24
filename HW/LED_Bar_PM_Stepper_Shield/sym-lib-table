@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "LED_Bar_PM_Stepper_Shield")(type "KiCad")(uri "${KIPRJMOD}/LED_Bar_PM_Stepper_Shield.kicad_sym")(options "")(descr ""))
+)
