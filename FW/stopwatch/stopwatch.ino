@@ -60,7 +60,7 @@ static u8 cnts[4]={0,0,0,0}; // sec*10, sec, sec/10, sec/100
 
 void loop() {
 
-	u8 back=pb.left;
+	//u8 back=pb.left;
 
 	if(pb.up==1){
 		cnts[0]=0;
@@ -69,7 +69,7 @@ void loop() {
 		cnts[3]=0;	
 	}
 
-	if(back==1){
+	if(pb.left==1){
 		if(cnts[2]!=0){
 			cnts[2]--;
 			delay(100);
